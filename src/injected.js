@@ -79,7 +79,10 @@ styleEl.textContent = `
         z-index: 1000;  /* Ensure buttons appear above other elements */
         font-size: 20px;  /* Make buttons more visible */
         padding: 5px;
-        color: var(--yt-spec-text-primary, #fff);  /* Use YouTube's text color variables */
+        color: var(--yt-spec-text-primary, #0f0f0f);  /* Use YouTube's text color variables, fall back to light-mode text color */
+    }
+    html[dark] .watched-button {
+        color: var(--yt-spec-text-primary, #f1f1f1);  /* fall back to dark-mode text color */
     }
     .watched-button:hover {
         opacity: 1;
